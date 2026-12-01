@@ -37,4 +37,3 @@ All checked or downloaded on 2026-12-01 unless noted. Local copies sit in the sh
 ## Local records used as pointers
 
 - A local screen file (fetched 2026-11-30): candidate list, not trusted.
-- A local workbook row: email, area and three papers.

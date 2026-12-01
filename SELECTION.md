@@ -1,6 +1,6 @@
 # Paper selection: Baharan Mirzasoleiman
 
-Depth: quick (Harsh, 1 Dec): at most 2 candidates, take the first that passes the feasibility gate. She has not named or offered a paper. The eligibility pre-screen path named in the stage card does not exist; a local screen file (fetched 2026-11-30) lists 25 Semantic Scholar papers. It was used only as a pointer. Both candidates below were checked against primary sources on 2026-12-01.
+Depth: quick (Harsh, 1 Dec): at most 2 candidates, take the first that passes the feasibility gate. She has not named or offered a paper. The eligibility preliminary review path named in the stage card does not exist; a local screen file (fetched 2026-11-30) lists 25 Semantic Scholar papers. It was used only as a pointer. Both candidates below were checked against primary sources on 2026-12-01.
 
 ## Candidate 1: Coresets for Data-efficient Training of Machine Learning Models (CRAIG)
 
