@@ -1,0 +1,29 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/block-03.json",
+  "results/extension/block-04.json",
+  "results/extension/block-05.json",
+  "results/extension/block-06.json",
+  "results/extension/block-07.json",
+  "results/extension/block-08.json",
+  "results/extension/block-09.json",
+  "results/extension/block-10.json",
+  "results/extension/block-11.json",
+  "results/extension/block-12.json",
+  "results/extension/block-13.json",
+  "results/extension/block-14.json",
+  "results/extension/block-15.json",
+  "results/extension/block-16.json",
+  "results/extension/block-17.json",
+  "results/extension/block-18.json",
+  "results/extension/block-19.json",
+  "results/extension/block-20.json",
+  "results/extension/block-21.json",
+  "results/extension/block-22.json",
+  "results/extension/summary.json",
+  "results/extension/progress.jsonl"
+ ],
+ "finished_at": "2026-12-01T14:45:12+0530"
+}

@@ -1,0 +1,17 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T14:37:08+0530",
+ "files": {
+  "PROTOCOL.md": "b49f7fa698896ff0db3e9963288442b6e49a41711a8508e5ba9e91856db89266",
+  "environment/pyproject.toml": "c6de6de5795118a4ea5af2cc0900fb4cc965eec1ba6b7f0301cb5d334231e0a2",
+  "environment/uv.lock": "f065f5310b8cd21bca809d76cc2f2b4897bcbf758819ea9f7ce9a56af61d0f3b",
+  "scripts/_paths.py": "51f69f12454cb48400147708e490ae02799021ae475e22a7254a00386f780fcc",
+  "scripts/power_check.py": "0fe57e893b3e6e3eb323c63d623ca706c363a6102aa70543a96808773dcf2025",
+  "scripts/receipt_run.py": "12202e1ebbe5f9cb3dbd16117223f6d7b889e3d799351065b8ed1abad8d61a31",
+  "scripts/run_baseline.py": "713de2a40efd00e9b17079994af386f44deb4690c8623d512f6e89ba2dff9b17",
+  "scripts/run_extension.py": "e136c54f72be0dbaf630c2a2878bfb3498e7c131a2543c2b29a483067fdc4f2e",
+  "src/craig_check.py": "44721b0f8e5ac3e62016004b2e5d1fbc7c1ab8ff1fd795abb27229a9a7da6850",
+  "src/endpoint.py": "7665a7f62f10754a501d8163148fbc74c03e93aa4b821b8938745a40b12a95b7",
+  "tests/test_craig_check.py": "6b60d49ffa0125f4e5c48c0b039151566564a343848f30938a2c8e1798483df7"
+ }
+}

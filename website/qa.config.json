@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-028-prefs"],
+  "steps": [
+    {"name": "choose block 11", "actions": [{"select": ["#block-a", "11"]}], "expect": [{"text": ["#col-a-title", "Block 11"]}, {"text": ["#table-caption", "Block 11"]}]},
+    {"name": "compare with block 21", "actions": [{"select": ["#block-b", "21"]}], "expect": [{"text": ["#col-b-title", "Block 21"]}, {"text": ["#table-caption", "compared with block 21"]}]},
+    {"name": "switch to the uniform control", "actions": [{"click": "label:has(#control-uniform)"}], "expect": [{"text": ["#chart-caption-control", "uniform"]}, {"text": ["#table-caption", "uniform"]}]},
+    {"name": "open the extension method", "actions": [{"click": "#method-details summary"}], "expect": [{"visible": "#method-details p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

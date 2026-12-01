@@ -1,0 +1,13 @@
+[project]
+name = "study-028-craig-check"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+package = false

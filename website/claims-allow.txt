@@ -1,0 +1,7 @@
+# Structural numbers that may appear in page text: the publication year, the arXiv id, paper section and equation numbers, and chart axis ticks.
+2020
+1906.01827
+3.1
+0.2
+0.5
+404

@@ -1,0 +1,299 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "PROTOCOL.md": "b49f7fa698896ff0db3e9963288442b6e49a41711a8508e5ba9e91856db89266",
+  "results/extension-console.log": "9b0a97e7542ffb40d9cdc8f7f5f41ca5afa5bcdd3313fc3f7d28a015582162cf",
+  "results/extension-run.json": "590865bf4d30e5e62723b6a0f10e8b9c730624cff1eb09af07486b76c8582af8",
+  "results/extension-run.runner.json": "90245a784b35cbd8a1595b3cb6c5af97e256097ebef5610d4ae8b5139477cfa1",
+  "results/extension/block-03.json": "fed50826e1a23156bb4d7831bfcdcb97018fa547b227179b09b9f6466db66ad3",
+  "results/extension/block-04.json": "2231087a031dd2c2be9e707313cf47483f080b55f4e5ebbfb12129c78f3b307b",
+  "results/extension/block-05.json": "ca05f92ba6db94906711a664579bf4c36de204fce55d504b9c6e00e16d96f6e1",
+  "results/extension/block-06.json": "dbe75d3c860430c0a4e85fbc67f6331d5c5c0e453cd6ee3cd92542f8097fd27a",
+  "results/extension/block-07.json": "5e35f9127e473b1dbca4a2c2b672560a1cd276405d2771b7752fc3a4c1e1700a",
+  "results/extension/block-08.json": "09124783ccbe042964193e8dbd31d2c7175a1289242051be815aebc061b47df3",
+  "results/extension/block-09.json": "dffacf41cab8507ee68f725068e14938c867d5f02273f321387f6e51fe141f07",
+  "results/extension/block-10.json": "e46af8f8fa3bca9c57609fda950f80ab712c910aba6504676639cec62d89080f",
+  "results/extension/block-11.json": "2b001904870e367bcc0967473a4748118f9f551f1e5f15af8b02b5f868e2334f",
+  "results/extension/block-12.json": "8d2624c003191aa57bc7507ff42391bdb142fbdb9cfe9c8ee15261275599be2c",
+  "results/extension/block-13.json": "ae839baabc1fc559ff58898de68b3ab5b69c7dcab7a154957eda70cd6a991883",
+  "results/extension/block-14.json": "aa9e9315943b9ce7729d27cfe02e0f8cea1fc5d46ce93f86587e15e1a66055cd",
+  "results/extension/block-15.json": "d873a072aa2b732c3f8d53fadddf31977e01265395da5ce1eaf8e65d2ab09f8f",
+  "results/extension/block-16.json": "8860248168d071a1cc24718f4db265737cd68805e9108163fe553e02931317b2",
+  "results/extension/block-17.json": "2b49efafb3b78140a2e5af5b23a5f252e904a9ad33a17b6595399e8f0538f1af",
+  "results/extension/block-18.json": "8285f22e4077c150d0fa26e35275f29eea8d4c9c7e78810f119d0a4a800f9d65",
+  "results/extension/block-19.json": "c5c57a55fced7664b5e023375f1bff5b00e0ea598537652ea97f146f8fea2444",
+  "results/extension/block-20.json": "191dab53fd7fbbe5de88b04facef21cf9be268a9b5c8ee0dbc58ba811f8bbd3e",
+  "results/extension/block-21.json": "f770467788fe2871f1cf432186e437b6ac5593dd96056bff2cd1cfde3e5e54d2",
+  "results/extension/block-22.json": "8457dc6743e30a4bf379862f04d03cbdf7bc66f77d3a28422d4530e253379aee",
+  "results/extension/progress.jsonl": "e5d963f19ff2428eea518d8c107b201d71b7b9744943be7cdcc0e6be63c6320a",
+  "results/extension/summary.json": "83bdcde2b8dff49cece2a208693d3e362a1c07762bb7ca12f956c9d91c6d28ca",
+  "results/freeze.json": "aba5a8c24f748e223c272d831f8c2b0bf8d713429aeb42b8ce326afd3687db91",
+  "cache/datasets/study-028/ijcnn1.bz2": "450dee8470b168e47b9fae1fc160396b8a809c675737837fce3acd51dcdc0481"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "data sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "450dee8470b168e47b9fae1fc160396b8a809c675737837fce3acd51dcdc0481"
+  },
+  {
+   "name": "output sha256 match extension-run.json",
+   "ok": true,
+   "detail": "23 files"
+  },
+  {
+   "name": "runner record sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal files unchanged",
+   "ok": true,
+   "detail": "11 files"
+  },
+  {
+   "name": "block id equals file name",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "block files are exactly the protocol cohort",
+   "ok": true,
+   "detail": "[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]"
+  },
+  {
+   "name": "no development or spare block used",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary cohort equals protocol cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "block size",
+   "ok": true,
+   "detail": "2000"
+  },
+  {
+   "name": "data size and positives match PROTOCOL.md",
+   "ok": true,
+   "detail": "49990 points, 4853 positive"
+  },
+  {
+   "name": "positives per block match the rebuilt partition",
+   "ok": true,
+   "detail": "mismatched blocks: []"
+  },
+  {
+   "name": "per-block identities (ratio, D, D10, arm-shared CRAIG error, ranges)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress log: one row per block, in order, same D",
+   "ok": true,
+   "detail": "20 rows"
+  },
+  {
+   "name": "primary endpoint recomputed equals summary.json",
+   "ok": true,
+   "detail": "mean -0.660542, CI -0.743299 to -0.577785; diffs []"
+  },
+  {
+   "name": "primary in extension-run.json equals recomputation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary uniform_D recomputed equals summary.json",
+   "ok": true,
+   "detail": "diffs []"
+  },
+  {
+   "name": "secondary stratified_D10 recomputed equals summary.json",
+   "ok": true,
+   "detail": "diffs []"
+  },
+  {
+   "name": "secondary stratified_D_f0.3 recomputed equals summary.json",
+   "ok": true,
+   "detail": "diffs []"
+  },
+  {
+   "name": "on-path ratio below 1 count",
+   "ok": true,
+   "detail": "20 of 20"
+  },
+  {
+   "name": "mechanism counts",
+   "ok": true,
+   "detail": "top decile 20 of 20, straddle 20 of 20"
+  },
+  {
+   "name": "H1 numerical targets",
+   "ok": true,
+   "detail": "mean -0.661, upper -0.578, negative 20 of 20"
+  },
+  {
+   "name": "ranges stated in CONTINUATION.md Stage 9",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the contents of block-03 and block-04",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "block id equals file name"
+   ]
+  },
+  {
+   "name": "reorder: swap block-03 and block-04 and rewrite their block ids",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "positives per block match the rebuilt partition",
+    "progress log: one row per block, in order, same D"
+   ]
+  },
+  {
+   "name": "score change: block 7 stratified_D + 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "per-block identities (ratio, D, D10, arm-shared CRAIG error, ranges)",
+    "progress log: one row per block, in order, same D",
+    "primary endpoint recomputed equals summary.json",
+    "primary in extension-run.json equals recomputation",
+    "ranges stated in CONTINUATION.md Stage 9"
+   ]
+  },
+  {
+   "name": "score change, internally consistent: block 9 off-path CRAIG error x 0.9 with ratio and D rewritten",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "progress log: one row per block, in order, same D",
+    "primary endpoint recomputed equals summary.json",
+    "primary in extension-run.json equals recomputation",
+    "secondary uniform_D recomputed equals summary.json",
+    "ranges stated in CONTINUATION.md Stage 9"
+   ]
+  },
+  {
+   "name": "membership change: block 22 replaced by spare block 23",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "block files are exactly the protocol cohort",
+    "no development or spare block used",
+    "positives per block match the rebuilt partition",
+    "progress log: one row per block, in order, same D"
+   ]
+  },
+  {
+   "name": "membership change: block 12 dropped",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "block files are exactly the protocol cohort",
+    "progress log: one row per block, in order, same D",
+    "primary endpoint recomputed equals summary.json",
+    "primary in extension-run.json equals recomputation",
+    "secondary uniform_D recomputed equals summary.json",
+    "secondary stratified_D10 recomputed equals summary.json",
+    "secondary stratified_D_f0.3 recomputed equals summary.json",
+    "on-path ratio below 1 count",
+    "mechanism counts",
+    "ranges stated in CONTINUATION.md Stage 9"
+   ]
+  },
+  {
+   "name": "label flip: one data label flipped in cohort block 5",
+   "rejected": true,
+   "failed_checks": [
+    "data sha256 matches PROTOCOL.md",
+    "data size and positives match PROTOCOL.md",
+    "positives per block match the rebuilt partition"
+   ]
+  },
+  {
+   "name": "label flip: primary verdict relabelled tie in summary.json",
+   "rejected": true,
+   "failed_checks": [
+    "output sha256 match extension-run.json",
+    "primary endpoint recomputed equals summary.json"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.6605423298304958,
+  "primary": {
+   "k": 20,
+   "mean": -0.6605423298304958,
+   "sd": 0.17682563791389527,
+   "ci95": [
+    -0.743299275798591,
+    -0.5777853838624005
+   ],
+   "half_width": 0.08275694596809527,
+   "positive_blocks": 0,
+   "sign_share": 1.0,
+   "margin": 0.22314355131420976,
+   "verdict": "advantage grows off path"
+  },
+  "uniform_D": {
+   "k": 20,
+   "mean": -0.4924149694665362,
+   "sd": 0.1754873211818359,
+   "ci95": [
+    -0.5745455639236748,
+    -0.4102843750093975
+   ],
+   "half_width": 0.08213059445713865,
+   "positive_blocks": 0,
+   "sign_share": 1.0,
+   "margin": 0.22314355131420976,
+   "verdict": "advantage grows off path"
+  },
+  "stratified_D10": {
+   "k": 20,
+   "mean": -0.294354629910266,
+   "sd": 0.2348728762935958,
+   "ci95": [
+    -0.40427851969295237,
+    -0.18443074012757965
+   ],
+   "half_width": 0.10992388978268636,
+   "positive_blocks": 1,
+   "sign_share": 0.95,
+   "margin": 0.22314355131420976,
+   "verdict": "advantage grows off path"
+  },
+  "stratified_D_f0.3": {
+   "k": 20,
+   "mean": -0.3885235347979727,
+   "sd": 0.2868715289589736,
+   "ci95": [
+    -0.5227835431424814,
+    -0.25426352645346395
+   ],
+   "half_width": 0.1342600083445087,
+   "positive_blocks": 1,
+   "sign_share": 0.95,
+   "margin": 0.22314355131420976,
+   "verdict": "advantage grows off path"
+  },
+  "on_path_ratio_below_1": 20,
+  "blocks_top_decile_share_on_above_off": 20,
+  "blocks_straddle_off_above_on": 20,
+  "negative_blocks_primary": 20
+ },
+ "scope": "recomputes block and cohort statistics from the block JSON files; it does not recompute per-point gradient errors, CRAIG subsets or SGD paths"
+}

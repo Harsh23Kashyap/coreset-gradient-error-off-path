@@ -1,0 +1,110 @@
+{
+ "paper": {
+  "title": "Coresets for Data-efficient Training of Machine Learning Models",
+  "version": "arXiv 1906.01827v3",
+  "url": "https://arxiv.org/abs/1906.01827v3",
+  "pdf_sha256": "0b1d7d169887b38223bd294ebc6618de562aae2d8cacf707a16b6ac626f43819"
+ },
+ "depth": "express",
+ "pages_total": 18,
+ "pages_read": 3,
+ "pages_read_list": [
+  1,
+  7,
+  8
+ ],
+ "pages_skimmed": 15,
+ "pages_partly_read": [
+  2,
+  3,
+  4,
+  10,
+  17
+ ],
+ "pages_skimmed_note": "Pages 2, 3, 4 and 10 were partly read (introduction second column, Section 3 and 3.1, Section 3.2 text before Algorithm 1, Conclusion) and page 17 was glanced at through a text extract; all five are counted as skimmed. Pages 5, 6, 9, 11 to 16 and 18 were skimmed. Nothing is claimed from a skimmed page beyond what sections_read lists.",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction (page 1 in full, start of page 2)",
+  "3 Coresets for Accelerating Incremental Gradient Descent (opening)",
+  "3.1 Upper-bound on the Estimation Error",
+  "3.2 The CRAIG Algorithm (text before Algorithm 1)",
+  "4.2 Theorem 2 statement",
+  "5 Experiments (opening)",
+  "5.1 Convex Experiments",
+  "Figure 1",
+  "Figure 2",
+  "Figure 3",
+  "6 Conclusion"
+ ],
+ "figures_total": 6,
+ "figures_note": "Main text has Figures 1 to 6 and no tables; appendix figures were not counted.",
+ "figures_inspected": [
+  "Figure 1 (page 7, rendered as an image at 110 dpi)",
+  "Figure 2 (page 8, cropped and rendered as an image at 220 dpi)",
+  "Figure 3 (page 8, rendered as an image at 80 dpi)",
+  "Figure 4 (page 8, rendered at 80 dpi; seen, not part of the reproduced result)"
+ ],
+ "code": {
+  "repo": "https://github.com/baharanm/craig",
+  "commit": "b0374a27f2503e9058ac529b556b8f5dc8b68577",
+  "license": "none found (no LICENSE file in the repository root)",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 27
+   },
+   {
+    "path": "requirements.txt",
+    "lines": 42
+   },
+   {
+    "path": "lazy_greedy.py",
+    "lines": 108
+   },
+   {
+    "path": "logistic.py",
+    "lines": 127,
+    "ranges": "28-70, 407-490, plus a grep index of definitions"
+   },
+   {
+    "path": "util.py",
+    "lines": 98,
+    "ranges": "108-133, 284-294, 430-490, plus a grep index of definitions"
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "train_resnet.py",
+   "reason": "CIFAR-10 ResNet-20 path; GPU-scale, not reproduced"
+  },
+  {
+   "path": "resnet.py",
+   "reason": "model for the CIFAR-10 path"
+  },
+  {
+   "path": "GradualWarmupScheduler.py",
+   "reason": "used only by the CIFAR-10 path"
+  },
+  {
+   "path": "mnist.py",
+   "reason": "non-convex MNIST path, not reproduced"
+  },
+  {
+   "path": "logistic.py lines 72-155, 156-297, 298-406",
+   "reason": "optimizers, data loading and the training loop for Figure 1; read before Figure 1 is attempted"
+  },
+  {
+   "path": "paper Appendix A and B (pages 13 to 18)",
+   "reason": "proofs; Appendix B holds the logistic regression gradient bound needed for the Figure 2 epsilon curve and must be read before that curve is computed"
+  }
+ ],
+ "open_questions": [
+  "logistic.py gradient_difference, lines 455 to 472: full_grad = [W, b] (line 455) is a Python list and LogisticRegression.gradient returns a NumPy array of two arrays, so full_grad += grad (line 468) may extend the list instead of adding gradients, and f_grad (line 472) would then be built from the initial zeros. Found by reading only; a run under the pinned numpy 1.16 is needed to see what this code computes and whether it produced Figure 2.",
+  "LogisticRegression.gradient (logistic.py line 64) uses self.W for the L2 term while the gradient is evaluated at the params passed in, so the regularization term may be computed at zero weights. Reading only; unverified.",
+  "How the epsilon curve in Figure 2 is computed numerically: Eq. (8) bounds the gradient distance by a constant times the feature distance, and the constant for logistic regression is in Appendix B, which was not read in this stage.",
+  "Figure 2 evaluates gradients at parameter points from the optimization path (up to 20 epochs of the best run, per logistic.py), while Eq. (2) is stated for all w. Whether CRAIG's advantage holds at points off the path is not reported.",
+  "The tuned learning rate schedules and values behind Figure 1 are not given in the main text.",
+  "The covtype half split seed and the ijcnn1 class counts are not given in the main text."
+ ]
+}
