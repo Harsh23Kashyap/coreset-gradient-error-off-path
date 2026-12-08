@@ -17,10 +17,10 @@ p, li, dd, td, th { hyphens: auto; }
 
 /* Wide tables and charts scroll inside a named, focusable region; the page itself never scrolls sideways. */
 .scroll-region { overflow-x: auto; max-width: 100%; }
-.scroll-region:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.scroll-region:focus-visible { outline: 3px solid var(--focus-ring, currentColor); outline-offset: 2px; }
 
 /* Controls stay at least 44px and keep a visible focus ring. */
 button, [role="button"], input, select, summary { min-height: 44px; font: inherit; }
-:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--focus-ring, currentColor); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }

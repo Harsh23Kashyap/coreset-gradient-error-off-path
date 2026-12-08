@@ -1,5 +1,6 @@
 /* Study-028 design: a weights and measures office. One warm neutral ramp, one brass accent on the open rings and the selection. */
 :root {
+  --focus-ring: var(--text);
   color-scheme: light dark;
   --page: #f6f6f3; --panel: #ffffff; --text: #1d1c19; --text-2: #4b4840; --muted: #5f5b52;
   --accent: #795b06; --rule: #858074; --band: #f3ecd9; --hair: rgba(29, 28, 25, 0.1);
