@@ -100,13 +100,13 @@ function render(data: Site): void {
   <div class="wrap">
     <section class="hero" aria-labelledby="question">
       <div class="hero-text">
-        <h1 id="question">Does CRAIG's subset match the full gradient off the training path?</h1>
+        <h1 id="question">CRAIG beyond the training path</h1>
         <p class="lede">Figure 2 of the CRAIG paper checks its weighted subset's gradient error only along one SGD path. We also checked random points of the same norms.</p>
+        <p class="opening-action"><button id="go-inspect" class="btn btn-primary" type="button">Compare held-out blocks</button></p>
         <div class="finding">
           <h2 class="h-small">Off the path, class-stratified control, fraction 0.1</h2>
           <p class="figure-num">${esc(c1.display_values[0])} of ${esc(c1.display_values[1])} blocks</p>
           ${claimBlock(data, "C1")}
-          ${claimBlock(data, "C2")}
         </div>
         <div class="finding">
           <h2 class="h-small">On the SGD path, where Figure 2 measures, class-stratified control</h2>
@@ -124,7 +124,6 @@ function render(data: Site): void {
             <dt>${mark("off")} Random points</dt><dd>${f3(ex.stratified.off_ratio)}</dd>
             <dt>D</dt><dd>${f3(ex.stratified.D)}</dd>
           </dl>
-          <button id="go-inspect" class="btn btn-primary" type="button">Inspect a block</button>
         </div>
       </div>
       <figure class="rail panel">
@@ -142,6 +141,36 @@ function render(data: Site): void {
         </figcaption>
       </figure>
     </section>
+
+    <section id="inspector" aria-labelledby="inspector-h">
+      <h2 id="inspector-h">Block inspector, fraction 0.1</h2>
+      <p>Pick a held-out block, compare a second, download the record.</p>
+      <div class="controls">
+        <div class="field"><label for="block-a">Block</label><select id="block-a">${options}</select></div>
+        <div class="field"><label for="block-b">Compare with</label><select id="block-b"><option value="">No second block</option>${options}</select></div>
+      </div>
+      <div class="playrow">
+        <button id="play" class="btn" type="button">Play all blocks</button>
+        <button id="reset" class="btn" type="button">Reset</button>
+        <p id="playstate" aria-live="polite">Stopped</p>
+      </div>
+      <p id="table-hint" class="note table-hint">Scroll the table sideways to see each block’s values. Keyboard: focus the table, then use the arrow keys.</p>
+      <div class="scroll-region panel" role="region" aria-labelledby="table-caption" aria-describedby="table-hint" tabindex="0">
+        <table>
+          <caption id="table-caption"></caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col" class="num" id="col-a-title"></th><th scope="col" class="num" id="col-b-title"></th></tr></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+      <div class="export-row">
+        <button id="export" class="btn btn-primary" type="button">Download this record</button>
+              </div>
+      <details>
+        <summary>How the inspector works</summary>
+        <p>Every value in the table is read from the block file named in its last row, through a build step that refuses to run unless the separate validation passed and every file hash matches. Nothing here is recomputed in the browser. The control follows the choice above the chart. The downloaded JSON carries the package version, the data sha256 and the claim ids, and <code>website/tools/check_export.py</code> compares each exported value with that file and its hash in the validation record.</p>
+      </details>
+    </section>
+
 
     <section aria-labelledby="paper-h">
       <h2 id="paper-h">The paper: CRAIG</h2>
@@ -165,6 +194,7 @@ function render(data: Site): void {
       <p>Eq. 2 covers every parameter vector of bounded norm, so we added random directions scaled to the path norms, on 20 held-out ijcnn1 blocks sealed before the run.</p>
       <details>
         <summary>Primary result in full</summary>
+        ${claimBlock(data, "C2")}
         <h3>Off the path against on the path, class-stratified control, fraction 0.1</h3>
         ${claimBlock(data, "C3")}
         ${claimBlock(data, "C4")}
@@ -181,34 +211,6 @@ function render(data: Site): void {
       <details id="method-details">
         <summary>Extension method</summary>
         <p>D is the log of the off-path ratio minus the log of the on-path ratio, so a negative D means CRAIG's lead over the random control grew away from the path. Each ratio divides CRAIG's largest error by the mean largest error of 20 random subsets of the same size. On-path points come from one SGD run on the full block; off-path points are standard normal directions scaled to the same norms. The hypothesis direction and its targets were sealed before the 20 cohort blocks were run.</p>
-      </details>
-    </section>
-
-    <section id="inspector" aria-labelledby="inspector-h">
-      <h2 id="inspector-h">Block inspector, fraction 0.1</h2>
-      <p>Pick a held-out block, compare a second, download the record.</p>
-      <div class="controls">
-        <div class="field"><label for="block-a">Block</label><select id="block-a">${options}</select></div>
-        <div class="field"><label for="block-b">Compare with</label><select id="block-b"><option value="">No second block</option>${options}</select></div>
-      </div>
-      <div class="playrow">
-        <button id="play" class="btn" type="button">Play all blocks</button>
-        <button id="reset" class="btn" type="button">Reset</button>
-        <p id="playstate" aria-live="polite">Stopped</p>
-      </div>
-      <div class="scroll-region panel" role="region" aria-labelledby="table-caption" tabindex="0">
-        <table>
-          <caption id="table-caption"></caption>
-          <thead><tr><th scope="col">Measure</th><th scope="col" class="num" id="col-a-title"></th><th scope="col" class="num" id="col-b-title"></th></tr></thead>
-          <tbody id="table-body"></tbody>
-        </table>
-      </div>
-      <div class="export-row">
-        <button id="export" class="btn btn-primary" type="button">Download this record</button>
-              </div>
-      <details>
-        <summary>How the inspector works</summary>
-        <p>Every value in the table is read from the block file named in its last row, through a build step that refuses to run unless the separate validation passed and every file hash matches. Nothing here is recomputed in the browser. The control follows the choice above the chart. The downloaded JSON carries the package version, the data sha256 and the claim ids, and <code>website/tools/check_export.py</code> compares each exported value with that file and its hash in the validation record.</p>
       </details>
     </section>
 
@@ -298,7 +300,11 @@ function render(data: Site): void {
   }
 
   const playback = new Playback(blocks.length, 900, (i) => { a = ids[i]; update(); }, (s) => { state = s; update(); });
-  const syncMotion = (): void => { playBtn.hidden = reducedMotion.matches; resetBtn.hidden = reducedMotion.matches; };
+  const syncMotion = (): void => {
+    if (reducedMotion.matches) playback.pause();
+    playBtn.hidden = reducedMotion.matches;
+    resetBtn.hidden = reducedMotion.matches;
+  };
   reducedMotion.addEventListener("change", syncMotion);
   syncMotion();
   new ResizeObserver(() => drawChart(false)).observe(probe, { box: "border-box" });

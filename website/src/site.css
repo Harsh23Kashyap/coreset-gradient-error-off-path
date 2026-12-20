@@ -105,3 +105,12 @@ section { padding-bottom: 1rem; }
 footer { border-top: 1px solid var(--hair); margin-top: 2rem; padding: 1rem 0 1.5rem; color: var(--muted); font-size: 0.8125rem; }
 footer p { margin: 0 0 0.25rem; }
 .skip { background: var(--panel); color: var(--text); border: 1px solid var(--rule); border-radius: 8px; }
+
+.opening-action { margin: 1.25rem 0 1.5rem; }
+.table-hint { font-size: 0.875rem; margin-bottom: 0.5rem; }
+
+/* Keep a single block’s values beside its labels on narrow screens. */
+tbody th { white-space: normal; min-width: 8rem; max-width: 24rem; }
+td.num:has(code) { white-space: normal; min-width: 8rem; }
+td code { display: block; overflow-wrap: anywhere; }
+td code + code { margin-left: 0; }
