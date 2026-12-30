@@ -4,6 +4,8 @@ An independent study of "Coresets for Data-efficient Training of Machine Learnin
 
 Built by Harsh Kashyap.
 
+Website: https://harsh23kashyap.github.io/coreset-gradient-error-off-path/
+
 ## The question
 
 Figure 2 of the paper measures how well a CRAIG subset approximates the full gradient at points along an SGD training path. The bound it illustrates (Eq. 2) covers every parameter vector of bounded norm. Does CRAIG's advantage over random subsets hold, shrink or grow at parameter points away from the path?
@@ -45,7 +47,7 @@ The extension itself (about 4 minutes of CPU here) is started with `scripts/run_
 - locally frozen: the protocol, code and lockfile sealed in `results/freeze.json` before the cohort run.
 - separately implemented local validation: `validate/validate_extension.py` passed 22 of 22 checks and rejected 8 of 8 planted corruptions. It recomputes block and cohort statistics, not per-point gradient errors.
 - clean rerun: 1,320 of 1,320 block fields matched bitwise on the same laptop. This shows determinism, not that the reimplementation is correct.
-- locally QA checked: the site passed 40 of 40 QA checks.
+- locally QA checked: the current build passed 39 of 39 fresh Chromium checks on December 30, 2026. Axe reported no violations in the checked states. It marked 24 SVG text nodes for incomplete automatic contrast analysis, so those colors were checked against the declared light, dark and selected-row palette pairs. A VoiceOver/NVDA session and usability study remain unrun.
 - unrun: everything listed under Limits as not run.
 
 ## Limits

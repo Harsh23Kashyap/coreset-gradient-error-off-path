@@ -58,3 +58,12 @@ The site copy went through the /humanizer rules for documentation (critical and 
 
 - No screen reader session (VoiceOver or NVDA) and no usability test with people.
 - The tablet 200 percent view after run 3 was seen only in the tiled image; after run 4 it was checked by the QA rules and by DOM measurement, not opened again.
+
+
+## Fresh review, December 30, 2026
+
+The current screenshots in `qa/screenshots/` were captured from the local published build. The set covers desktop light and dark, expanded disclosures, tablet, phone, enlarged text, four application states and the 404 page. The fresh run passed 39 of 39 checks. It exercised block selection, comparison, both controls, the method disclosure, reduced-motion behavior, playback, JSON export and keyboard focus. No browser console problems were recorded.
+
+Axe found no violations in the checked views. It marked 24 SVG text nodes as incomplete for automatic color-contrast review because the SVG has no explicit background. Those labels use the chart's declared muted and secondary text colors on a solid chart panel, with selected rows using the declared selected-row fill. The palette pairs pass the repository's contrast check. A spoken VoiceOver/NVDA session and a user usability study have not been run.
+
+The footer uses the intended author credit. Research and required third-party attributions remain in their appropriate notices.

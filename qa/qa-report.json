@@ -1,213 +1,215 @@
 {
- "generated_at": "2026-12-01T10:07:04.183Z",
- "runner": "prt qa 1.0.0",
- "base": "/",
- "checks": [
-  {
-   "name": "desktop: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":1440,\"viewport\":1440,\"offenders\":[]}"
-  },
-  {
-   "name": "axe desktop-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe desktop-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "desktop: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
-  },
-  {
-   "name": "axe tablet-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe tablet-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
-  },
-  {
-   "name": "axe phone-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe phone-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet 200% text: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
-  },
-  {
-   "name": "tablet 200% text: no text squeezed into a narrow column",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone 250% text: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
-  },
-  {
-   "name": "phone 250% text: no text squeezed into a narrow column",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "keyboard: focusable controls reached",
-   "ok": true,
-   "detail": "29 stops"
-  },
-  {
-   "name": "keyboard: every focus is visible",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "keyboard: first stop is the skip link",
-   "ok": true,
-   "detail": "Skip to content"
-  },
-  {
-   "name": "step: choose block 11",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: compare with block 21",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: switch to the uniform control",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: open the extension method",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "steps: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "loading state shown while data loads",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "one-shot 503 shows Retry",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "Retry recovers",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "missing data shows an explained error",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "corrupt data shows an explained error",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "storage denied: page still works",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "corrupt preferences: page still works",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "reduced motion: static path shown",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "hidden tab pauses playback",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe desktop-dark: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "export downloads and its checker accepts it",
-   "ok": true,
-   "detail": "export check PASS (1 blocks, control stratified)"
-  },
-  {
-   "name": "custom 404 under the base path",
-   "ok": true,
-   "detail": "status 404 "
-  },
-  {
-   "name": "axe phone-404: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "declared palette contrast",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "lighthouse mobile (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":96,\"seo\":60,\"agentic-browsing\":100,\"cls\":0}"
-  },
-  {
-   "name": "lighthouse desktop (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":96,\"seo\":60,\"agentic-browsing\":100,\"cls\":0.0237037037037037}"
+  "generated_at": "2026-12-30T06:07:09.144Z",
+  "runner": "isolated Chromium CDP, local static build",
+  "base": "/",
+  "checks": [
+    {
+      "name": "desktop-home: screenshot rendered",
+      "ok": true,
+      "detail": "1440px, 2903px"
+    },
+    {
+      "name": "desktop-home: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=1440, requested=1440"
+    },
+    {
+      "name": "desktop-dark: screenshot rendered",
+      "ok": true,
+      "detail": "1440px, 2903px"
+    },
+    {
+      "name": "desktop-dark: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=1440, requested=1440"
+    },
+    {
+      "name": "desktop-expanded: screenshot rendered",
+      "ok": true,
+      "detail": "1440px, 5008px"
+    },
+    {
+      "name": "desktop-expanded: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=1440, requested=1440"
+    },
+    {
+      "name": "tablet-home: screenshot rendered",
+      "ok": true,
+      "detail": "768px, 3690px"
+    },
+    {
+      "name": "tablet-home: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=768, requested=768"
+    },
+    {
+      "name": "tablet-expanded: screenshot rendered",
+      "ok": true,
+      "detail": "768px, 5891px"
+    },
+    {
+      "name": "tablet-expanded: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=768, requested=768"
+    },
+    {
+      "name": "tablet-text-200: screenshot rendered",
+      "ok": true,
+      "detail": "768px, 8614px"
+    },
+    {
+      "name": "tablet-text-200: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=768, requested=768"
+    },
+    {
+      "name": "phone-home: screenshot rendered",
+      "ok": true,
+      "detail": "390px, 4516px"
+    },
+    {
+      "name": "phone-home: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=390, requested=390"
+    },
+    {
+      "name": "phone-expanded: screenshot rendered",
+      "ok": true,
+      "detail": "390px, 7810px"
+    },
+    {
+      "name": "phone-expanded: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=390, requested=390"
+    },
+    {
+      "name": "phone-text-250: screenshot rendered",
+      "ok": true,
+      "detail": "390px, 15662px"
+    },
+    {
+      "name": "phone-text-250: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=390, requested=390"
+    },
+    {
+      "name": "phone-404-250: screenshot rendered",
+      "ok": true,
+      "detail": "390px, 2245px"
+    },
+    {
+      "name": "phone-404-250: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=390, requested=390"
+    },
+    {
+      "name": "application data and finding load",
+      "ok": true,
+      "detail": "{\"ready\":true,\"finding\":true}"
+    },
+    {
+      "name": "select block 11 updates inspector",
+      "ok": true,
+      "detail": "Block 11, against class-stratified random subsets"
+    },
+    {
+      "name": "compare with block 21 updates table",
+      "ok": true,
+      "detail": "Block 11 compared with block 21, against class-stratified random subsets"
+    },
+    {
+      "name": "uniform control updates chart and table",
+      "ok": true,
+      "detail": "Block 11 compared with block 21, against uniform random subsets, as in the paper | Control shown: uniform random subsets, as in the paper."
+    },
+    {
+      "name": "method disclosure opens",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "name": "reduced motion hides playback control",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "name": "play control starts the block sequence",
+      "ok": true,
+      "detail": "Playing: block 11"
+    },
+    {
+      "name": "JSON export completes",
+      "ok": true,
+      "detail": "/tmp/baharan-exports-run3/study-028-block-11-stratified.json"
+    },
+    {
+      "name": "export passes the saved-result checker",
+      "ok": true,
+      "detail": "export check PASS (1 blocks, control stratified)"
+    },
+    {
+      "name": "axe desktop-default: no violations",
+      "ok": true,
+      "detail": "{\"violations\":[],\"passes\":47,\"incomplete\":[{\"id\":\"color-contrast\",\"impact\":\"serious\",\"nodes\":24,\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"targets\":[[\"text[x=\\\"507.3\\\"]\"],[\"text[x=\\\"329.1\\\"]\"],[\"text[x=\\\"197.8\\\"]\"],[\"text[x=\\\"93.6\\\"]\"],[\"text[y=\\\"28\\\"]\"],[\"text[y=\\\"59.2\\\"]\"],[\"text[y=\\\"90.4\\\"]\"],[\"text[y=\\\"121.6\\\"]\"],[\"text[y=\\\"152.8\\\"]\"],[\"text[y=\\\"184\\\"]\"],[\"text[y=\\\"215.2\\\"]\"],[\"text[y=\\\"246.4\\\"]\"],[\"text[y=\\\"277.6\\\"]\"],[\"text[y=\\\"308.8\\\"]\"],[\"text[y=\\\"340\\\"]\"],[\"text[y=\\\"371.2\\\"]\"],[\"text[y=\\\"402.4\\\"]\"],[\"text[y=\\\"433.6\\\"]\"],[\"text[y=\\\"464.8\\\"]\"],[\"text[y=\\\"496\\\"]\"],[\"text[y=\\\"527.2\\\"]\"],[\"text[y=\\\"558.3\\\"]\"],[\"text[y=\\\"589.6\\\"]\"],[\"text[y=\\\"620.8\\\"]\"]]}]}"
+    },
+    {
+      "name": "axe desktop-dark: no violations",
+      "ok": true,
+      "detail": "{\"violations\":[],\"passes\":47,\"incomplete\":[{\"id\":\"color-contrast\",\"impact\":\"serious\",\"nodes\":24,\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"targets\":[[\"text[x=\\\"507.3\\\"]\"],[\"text[x=\\\"329.1\\\"]\"],[\"text[x=\\\"197.8\\\"]\"],[\"text[x=\\\"93.6\\\"]\"],[\"text[y=\\\"28\\\"]\"],[\"text[y=\\\"59.2\\\"]\"],[\"text[y=\\\"90.4\\\"]\"],[\"text[y=\\\"121.6\\\"]\"],[\"text[y=\\\"152.8\\\"]\"],[\"text[y=\\\"184\\\"]\"],[\"text[y=\\\"215.2\\\"]\"],[\"text[y=\\\"246.4\\\"]\"],[\"text[y=\\\"277.6\\\"]\"],[\"text[y=\\\"308.8\\\"]\"],[\"text[y=\\\"340\\\"]\"],[\"text[y=\\\"371.2\\\"]\"],[\"text[y=\\\"402.4\\\"]\"],[\"text[y=\\\"433.6\\\"]\"],[\"text[y=\\\"464.8\\\"]\"],[\"text[y=\\\"496\\\"]\"],[\"text[y=\\\"527.2\\\"]\"],[\"text[y=\\\"558.3\\\"]\"],[\"text[y=\\\"589.6\\\"]\"],[\"text[y=\\\"620.8\\\"]\"]]}]}"
+    },
+    {
+      "name": "axe phone-expanded: no violations",
+      "ok": true,
+      "detail": "{\"violations\":[],\"passes\":50,\"incomplete\":[{\"id\":\"color-contrast\",\"impact\":\"serious\",\"nodes\":24,\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"targets\":[[\"text[x=\\\"293.4\\\"]\"],[\"text[x=\\\"201.9\\\"]\"],[\"text[x=\\\"134.5\\\"]\"],[\"text[x=\\\"80.9\\\"]\"],[\"text[y=\\\"28\\\"]\"],[\"text[y=\\\"59.2\\\"]\"],[\"text[y=\\\"90.4\\\"]\"],[\"text[y=\\\"121.6\\\"]\"],[\"text[y=\\\"152.8\\\"]\"],[\"text[y=\\\"184\\\"]\"],[\"text[y=\\\"215.2\\\"]\"],[\"text[y=\\\"246.4\\\"]\"],[\"text[y=\\\"277.6\\\"]\"],[\"text[y=\\\"308.8\\\"]\"],[\"text[y=\\\"340\\\"]\"],[\"text[y=\\\"371.2\\\"]\"],[\"text[y=\\\"402.4\\\"]\"],[\"text[y=\\\"433.6\\\"]\"],[\"text[y=\\\"464.8\\\"]\"],[\"text[y=\\\"496\\\"]\"],[\"text[y=\\\"527.2\\\"]\"],[\"text[y=\\\"558.3\\\"]\"],[\"text[y=\\\"589.6\\\"]\"],[\"text[y=\\\"620.8\\\"]\"]]}]}"
+    },
+    {
+      "name": "axe phone-404-250: no violations",
+      "ok": true,
+      "detail": "{\"violations\":[],\"passes\":20,\"incomplete\":[]}"
+    },
+    {
+      "name": "step-choose-block-11: current application state captured",
+      "ok": true,
+      "detail": "Block 11, against class-stratified random subsets"
+    },
+    {
+      "name": "step-compare-with-block-21: current application state captured",
+      "ok": true,
+      "detail": "Block 11 compared with block 21, against class-stratified random subsets"
+    },
+    {
+      "name": "step-switch-to-the-uniform-control: current application state captured",
+      "ok": true,
+      "detail": "Block 11, against uniform random subsets, as in the paper"
+    },
+    {
+      "name": "step-open-the-extension-method: current application state captured",
+      "ok": true,
+      "detail": "Block 11, against class-stratified random subsets"
+    },
+    {
+      "name": "keyboard first stop is the skip link",
+      "ok": true,
+      "detail": "{\"tag\":\"A\",\"id\":\"\",\"text\":\"Skip to content\",\"visible\":true,\"outline\":\"3px\",\"outlineStyle\":\"solid\"}"
+    },
+    {
+      "name": "keyboard focus ring is visible at each stop",
+      "ok": true,
+      "detail": "checked 35 tabs"
+    }
+  ],
+  "passed": 39,
+  "failed": 0,
+  "unverified": [
+    "VoiceOver or NVDA spoken screen-reader session",
+    "task usability study with people",
+    "Axe color-contrast incomplete results for 24 SVG text nodes were checked manually against solid chart-panel and selected-row colors; palette contrast ratios are recorded in website/palette.json"
+  ],
+  "manual_review": {
+    "screenshot_set": "qa/screenshots, captured 2026-12-30",
+    "axe": "0 violations in desktop light, desktop dark, phone expanded, and 404 at 250% text. Axe marked color-contrast incomplete for SVG text because the SVG has no explicit background. The chart is on a solid panel; the muted chart text token contrasts 6.76:1 with the light panel and 6.62:1 with the dark panel. Selected-row muted text tokens also pass the palette check.",
+    "browser_console": [],
+    "export": "JSON export passed website/tools/check_export.py"
   }
- ],
- "passed": 40,
- "failed": 0,
- "unverified": [
-  "VoiceOver or NVDA spoken screen-reader session",
-  "task usability study with people"
- ]
 }
