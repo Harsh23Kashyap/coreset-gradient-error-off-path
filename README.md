@@ -29,14 +29,14 @@ Full numbers with their sources: `FINDINGS.md`, `CLAIMS.md`, `claims.json`.
 
 ## How to run
 
-Every command runs from this folder. The toolkit sits at `../../toolkit` and the dataset at `../../cache/datasets/study-028/ijcnn1.bz2`.
+Start each numbered step from the repository root. The commands below keep directory changes inside each step. The toolkit sits at `../../toolkit` and the dataset at `../../cache/datasets/study-028/ijcnn1.bz2`.
 
-1. Environment (uv, CPython 3.12): `cd environment && uv sync --frozen --python 3.12`. Details and the dataset download with its sha256 are in `environment/README.md`.
+1. Environment (uv, CPython 3.12): `(cd environment && uv sync --frozen --python 3.12)`. Details and the dataset download with its sha256 are in `environment/README.md`.
 2. Tests: `environment/.venv/bin/python -B -m pytest -q tests`
 3. Seal check: `PYTHONPATH=../../toolkit python3 -B -m prt check-seal .`
 4. Validator on the saved outputs: `environment/.venv/bin/python -B validate/validate_extension.py`
 5. Rerun comparison on the saved outputs: `python3 -B validate/compare_rerun.py`
-6. Site: `cd website && npm ci && npm run build && npm run check`, then `npm run preview` (binds 127.0.0.1).
+6. Site: `(cd website && npm ci && npm run build && npm run check && npm run preview)` (binds 127.0.0.1).
 7. Export check: `python3 -B website/tools/check_export.py qa/exports/study-028-block-11-stratified.json`
 
 The extension itself (about 4 minutes of CPU here) is started with `scripts/run_extension.py` through `prt heavy`, as written under Unrun in `PROTOCOL.md`. It refuses to start while `results/extension/` exists, so it never overwrites the first run.
